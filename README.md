@@ -5,9 +5,9 @@
 - 국가우수장학생(이공계) 선발 (2024.11)
 
 ## 🛠 Tech Stack
-- Languages · Python, Java, Swift, C++
-- Frameworks · Spring Boot, FastAPI, SwiftUI
-- Database · PostgreSQL, pgvector
+- Languages:  Python, Java, Swift, C++
+- Frameworks: Spring Boot, FastAPI, SwiftUI
+- Database:   PostgreSQL, pgvector
 
 ## 🚀 Projects
 
